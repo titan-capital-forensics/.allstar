@@ -1,0 +1,11 @@
+optConfig:
+  optOutStrategy: true
+action: issue
+threshold: 8
+checks:
+  - Pinned-Dependencies
+  - Token-Permissions
+  - Dangerous-Workflow
+  - Binary-Artifacts
+  - Security-Policy
+  - Vulnerabilities

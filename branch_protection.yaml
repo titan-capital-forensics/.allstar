@@ -1,0 +1,9 @@
+optConfig:
+  optOutStrategy: true
+action: issue
+enforceDefault: true
+requireApproval: false
+approvalCount: 0
+dismissStale: true
+blockForce: true
+enforceOnAdmins: false

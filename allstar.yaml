@@ -1,0 +1,8 @@
+# OpenSSF Allstar Organization-Wide Opt-Out Configuration
+# Enforces security baselines across all public repositories in titan-capital-forensics.
+optConfig:
+  optOutStrategy: true
+  optOutPrivateRepos: true
+  optOutArchivedRepos: true
+issueLabel: "allstar"
+issueFooter: "Automated policy check by OpenSSF Allstar (TITAN Capital Forensics LLC)."
