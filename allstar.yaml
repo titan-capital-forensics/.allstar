@@ -4,5 +4,6 @@ optConfig:
   optOutStrategy: true
   optOutPrivateRepos: true
   optOutArchivedRepos: true
+  optOutForkedRepos: true
 issueLabel: "allstar"
 issueFooter: "Automated policy check by OpenSSF Allstar (TITAN Capital Forensics LLC)."

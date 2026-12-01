@@ -1,5 +1,7 @@
 optConfig:
   optOutStrategy: true
+  optOutRepos:
+    - ".github"
 action: issue
 threshold: 8
 checks:
