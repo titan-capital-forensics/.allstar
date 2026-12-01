@@ -34,7 +34,7 @@ jobs:
     container:
       # Specifying allstar by sha since tags are mutable.
       # YOU ARE RESPONSIBLE FOR UPDATING THIS FINGERPRINT FOR NEW ALLSTAR RELEASES!
-      image: ghcr.io/ossf/allstar@sha256:a088ecec168b87733e454590a4a3ec9d927bbb4bcec6fe4829f52758f0e272e6 # v4.4.6-gha
+      image: ghcr.io/ossf/allstar@sha256:87231b16d18a1e666bd18b8f0e80bcd7fdcb5ee5e530fd58ab7593134027375f # v4.7-gha
       # TODO: Investigate running as non-root. Currently required for
       # GitHub Actions container compatibility, but overrides the
       # Chainguard image's default non-root user.
